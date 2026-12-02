@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<!-- desafio -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Candidatos</title>
+</head>
+<body>
+    <p><a href="index.html">← Voltar ao menu</a></p>
+    <h1>Cadastro de Candidatos</h1>
+ 
+    <form>
+        <fieldset>
+            <legend>Dados Pessoais</legend>
+            <p>
+                <label for="nome">Nome Completo:</label><br>
+                <input type="text" id="nome" required minlength="3" placeholder="Seu nome">
+            </p>
+            <p>
+                <label for="email">E-mail:</label><br>
+                <input type="email" id="email" required placeholder="seu@email.com">
+            </p>
+            <p>
+                <label for="tel">Telefone:</label><br>
+                <input type="tel" id="tel" required placeholder="(99) 99999-9999">
+            </p>
+            <p>
+                <label for="nascimento">Data de Nascimento:</label><br>
+                <input type="date" id="nascimento" required>
+            </p>
+        </fieldset>
+ 
+        <fieldset>
+            <legend>Dados Profissionais</legend>
+            <p>
+                <label for="area">Área de Atuação:</label><br>
+                <select id="area" required>
+                    <option value="" disabled selected>Selecione...</option>
+                    <option value="dev">Desenvolvimento</option>
+                    <option value="design">Design</option>
+                    <option value="dados">Dados</option>
+                </select>
+            </p>
+            <p>
+                <label for="salario">Pretensão Salarial (R$):</label><br>
+                <input type="number" id="salario" required placeholder="Ex: 3000">
+            </p>
+            <p>
+                <label for="portfolio">Portfólio (URL):</label><br>
+                <input type="url" id="portfolio" required placeholder="https://...">
+            </p>
+        </fieldset>
+ 
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
+ 

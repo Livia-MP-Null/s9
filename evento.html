@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- atv de aplicação -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscrição em Evento</title>
+</head>
+<body>
+    <p><a href="index.html">← Voltar ao menu</a></p>
+    <h1>Inscrição em Evento</h1>
+ 
+    <form>
+        <p>
+            <label for="nome">Nome Completo:</label><br>
+            <input type="text" id="nome" required minlength="3" placeholder="Seu nome completo">
+        </p>
+ 
+        <p>
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" required placeholder="seu@email.com">
+        </p>
+ 
+        <p>
+            <label for="telefone">Telefone:</label><br>
+            <input type="tel" id="telefone" required placeholder="(99) 99999-9999">
+        </p>
+ 
+        <p>
+            <label for="data">Data do Evento:</label><br>
+            <input type="date" id="data" required>
+        </p>
+ 
+        <p>
+            <label for="participantes">Quantidade de Participantes:</label><br>
+            <input type="number" id="participantes" min="1" max="10" required placeholder="1 a 10">
+        </p>
+ 
+        <p>
+            <label for="obs">Observações:</label><br>
+            <textarea id="obs" rows="3" placeholder="Informações adicionais"></textarea>
+        </p>
+ 
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
+ 

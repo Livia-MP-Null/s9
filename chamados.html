@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- desafio final -->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Abertura de Chamados</title>
+</head>
+<body>
+    <p><a href="index.html">← Voltar ao menu</a></p>
+    <h1>Abertura de Chamados Técnicos</h1>
+ 
+    <form>
+        <p>
+            <label for="equipamento">Número do Equipamento:</label><br>
+            <input type="text" id="equipamento" required minlength="3" maxlength="10" placeholder="Ex: PC-01">
+        </p>
+ 
+        <p>
+            <label for="data">Data:</label><br>
+            <input type="date" id="data" required>
+        </p>
+ 
+        <p>
+            <label for="prioridade">Prioridade:</label><br>
+            <select id="prioridade" required>
+                <option value="" disabled selected>Selecione...</option>
+                <option value="baixa">Baixa</option>
+                <option value="media">Média</option>
+                <option value="alta">Alta</option>
+            </select>
+        </p>
+ 
+        <p>
+            <label for="descricao">Descrição do Problema:</label><br>
+            <textarea id="descricao" required minlength="10" maxlength="200" rows="4" placeholder="Explique o problema..."></textarea>
+        </p>
+ 
+        <p>
+            <label for="email">E-mail do Solicitante:</label><br>
+            <input type="email" id="email" required placeholder="seu@email.com">
+        </p>
+ 
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
